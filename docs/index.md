@@ -30,6 +30,47 @@ into Unreal Engine 5.7 / 5.8 with nothing lost on the way.
 **MetaHuman** &nbsp;·&nbsp; **Cascadeur** &nbsp;·&nbsp; **Marvelous Designer**
 </div>
 
+## New: BZepeto
+
+<div class="cs-feature" markdown>
+
+### :material-star-shooting: BZepeto — ZEPETO Item Creator Suite <span class="cs-badge">New</span>
+
+**For ZEPETO creators.** Build the item in Blender, paint it in ArmorPaint and hand it
+to ZEPETO Studio in Unity — without exporting, importing and wiring materials by hand
+at every step.
+
+<div class="cs-course-grid" markdown>
+
+:simple-blender: **Blender**
+: ZEPETO checks and one-click Send, swing bone wizard, body shape, wearables, and the
+  ZEPETO playground rebuilt in Blender.
+
+:material-brush: **ArmorPaint**
+: Paint while you model over a live link, ZEPETO smart materials — denim, cotton, knit,
+  leather, metal — and stitches generated along the seams you select.
+
+:simple-unity: **Unity (ZEPETO Studio)**
+: Items and textures import on their own, with the ZEPETO shaders and texture slots set
+  automatically.
+
+:material-check-decagram: **Checked before it ships**
+: 13 ZEPETO checks per category — triangles, 512 px textures, UVs, bone influences,
+  names — each failure comes with the button that fixes it.
+
+</div>
+
+[![BZepeto — Blender, ArmorPaint and Unity into ZEPETO](assets/products/bzepeto.jpg)](https://mayalhc.gumroad.com/l/pehwlv){ .cs-wide }
+
+**Blender 4.5 – 5.3 · ZEPETO Studio (Unity 2020.3.9) · Windows 10/11**
+
+[:material-cart: Get BZepeto on Gumroad](https://mayalhc.gumroad.com/l/pehwlv){ .md-button .md-button--primary }
+[:material-book-open-variant: Guide](https://mayalhc.github.io/bzepeto/){ .md-button }
+
+*Unofficial tool — not affiliated with NAVER Z (ZEPETO).*
+
+</div>
+
 ## The course
 
 <div class="cs-feature" markdown>
@@ -196,6 +237,25 @@ prepared for MetaHuman.
 
 </div>
 
+### ZEPETO
+
+<div class="grid cards" markdown>
+
+-   [![BZepeto](assets/products/bzepeto.jpg)](https://mayalhc.github.io/bzepeto/)
+
+    ### BZepeto <span class="cs-badge">New</span>
+
+    ZEPETO items from Blender through ArmorPaint into ZEPETO Studio: ZEPETO checks and
+    Send, swing bones, live painting with smart materials and stitches, and automatic
+    ZEPETO shaders in Unity.
+
+    ---
+
+    [:material-book-open-variant: Guide](https://mayalhc.github.io/bzepeto/) ·
+    [:material-cart: Store](https://mayalhc.gumroad.com/l/pehwlv)
+
+</div>
+
 ### Effects
 
 <div class="grid cards" markdown>
@@ -226,6 +286,7 @@ prepared for MetaHuman.
     **Making it move** → NovaBone Dynamics.
     **MetaHuman character data** → MetaBridge DNA in Blender, MetaBridge Forge in Unreal.
     **Animation** → MotionForge. **Effects** → VFXForge PRO.
+    **ZEPETO items** → BZepeto.
 
 ---
 
